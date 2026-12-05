@@ -2,7 +2,7 @@
 # Roborock offline kit - installer
 # Works on OpenWRT / GL.iNet routers
 
-REPO_URL="https://raw.githubusercontent.com/serphen/roborock-offline/main"
+REPO_URL="https://github.com/whaijing-01/roborockoffline"
 INSTALL_DIR="/usr/share/roborock-offline"
 CONF_FILE="/etc/roborock.conf"
 SERVICE_PROXY="roborock-proxy"
